@@ -1,0 +1,64 @@
+{
+	"name": "backend",
+	"version": "1.0.0",
+	"description": "Library Resource Tracking System",
+	"main": "src/server.ts",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "ts-node src/server.ts",
+		"dev": "nodemon src/server.ts"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/AnshumohanAcharya/IoT-LRT.git"
+	},
+	"keywords": [
+		"IoT",
+		"LRT"
+	],
+	"author": "Group 10",
+	"license": "ISC",
+	"bugs": {
+		"url": "https://github.com/AnshumohanAcharya/IoT-LRT/issues"
+	},
+	"homepage": "https://github.com/AnshumohanAcharya/IoT-LRT#readme",
+	"dependencies": {
+		"@cloudflare/itty-router-openapi": "^1.1.1",
+		"@serialport/stream": "^10.4.0",
+		"@types/cors": "^2.8.17",
+		"@types/dotenv": "^8.2.0",
+		"@types/jsonwebtoken": "^9.0.7",
+		"@types/mongoose": "^5.11.97",
+		"@types/nodemon": "^1.19.6",
+		"@types/swagger-jsdoc": "^6.0.4",
+		"cookie-parser": "^1.4.7",
+		"cors": "^2.8.5",
+		"dotenv": "^16.4.5",
+		"express": "^4.21.1",
+		"itty-router": "^5.0.18",
+		"jsonwebtoken": "^9.0.2",
+		"mongoose": "^8.8.1",
+		"morgan": "^1.10.0",
+		"node-cron": "^3.0.3",
+		"nodemailer": "^6.9.16",
+		"nodemon": "^3.1.7",
+		"serialport": "10.4.0",
+		"swagger-jsdoc": "^6.2.8",
+		"swagger-ui-express": "^5.0.1",
+		"ts-node": "10.9.1",
+		"uuid": "^11.0.2",
+		"zod": "^3.23.8"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "1.9.4",
+		"@types/cookie-parser": "^1.4.7",
+		"@types/express": "4.17.17",
+		"@types/morgan": "^1.9.9",
+		"@types/node": "18.15.11",
+		"@types/node-cron": "3.0.11",
+		"@types/nodemailer": "6.4.16",
+		"@types/serialport": "8.0.3",
+		"@types/swagger-ui-express": "^4.1.6",
+		"typescript": "4.9.5"
+	}
+}
